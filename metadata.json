@@ -1,0 +1,5 @@
+{
+  "name": "Polaris - Wave Polarization Lab",
+  "description": "An interactive physics lab for visualizing and analyzing electromagnetic wave polarization. Features a real-time phasor engine and an AI tutor for solving complex wave problems.",
+  "requestFramePermissions": []
+}
